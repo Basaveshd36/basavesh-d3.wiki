@@ -4,4 +4,4 @@
 
 | sl.no | name of the student | contact number |
 |-------|---------------------|------------|
-|1.| BASAVESH PATIL|9481657507
+|1.| BASAVESH PATIL|9481657507|
