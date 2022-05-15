@@ -1,8 +1,8 @@
 # WELCOME TO FIRST ASSIGNMNET OF BASAVESH D3 GROUP
 ## COURSE ENGNEERING EXPLORATION 
-### group number-D3  group size -3
-#### group members details 
-| sl.no| name of the student | hobbies | address | photo |
+### Group number - D3  Group size - 3
+#### Group members details 
+| Sl.no| Name of the student | Hobbies | Address | Photo |
 |------|---------------------|---------|---------|-------|
 |1.| BASAVESH PATIL| PLAYING TABLE TENNIS| VAISHANAVI RESDUENCY FLAT NO-2 SANGAMESHWAR NAGAR APMC MAIN ROAD BGM|![JPG (1)](https://user-images.githubusercontent.com/105410034/168438905-5697bb56-3a3d-4b45-ba4c-2009ebd1d94a.jpg)|
 |2.| PRITHVIRAJ K KAMBALE | PLAYING,WATHING MOVIES |Malleppanavar chawl Bailhongal bgm district |![WhatsApp Image 2022-05-15 at 7 59 26 PM](https://user-images.githubusercontent.com/105410034/168478209-943333aa-c7ea-4fe6-ac39-6cd1f65df986.jpeg)|
